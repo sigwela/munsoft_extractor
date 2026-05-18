@@ -189,4 +189,4 @@ MIT License
 
 ## Author
 
-Munsoft Extractor Team
+Sigwela Sonwabile
